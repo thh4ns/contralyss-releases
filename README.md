@@ -8,6 +8,14 @@
 
 <p align="center">Les boutons ouvrent la dernière version. Prenez ensuite le fichier de votre ordinateur, dans « Assets ».</p>
 
+## Installer avec une commande
+
+```
+npx saint-claire contralyss
+```
+
+À coller dans le **Terminal** sur Mac, ou dans l’**Invite de commandes** sur Windows. Il faut d’abord installer [Node.js](https://nodejs.org), version LTS. Si une confirmation est demandée, tapez `y`.
+
 ## Quel fichier choisir ?
 
 | Votre ordinateur | Fichier à télécharger |
